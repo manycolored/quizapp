@@ -1,0 +1,19 @@
+/* this special formatting allows the option boxes to change color to green if the correct one is selected; red otherwise. */
+
+.option-box {
+    border: 1px solid darkslateblue;
+    padding: 10px;
+    margin: 5px 0; 
+    background: white;
+    cursor: pointer;
+    width: fit-content;
+    transition: background 0.2s; 
+}
+
+.correct {
+    background: green;
+}
+
+.incorrect {
+    background: red;
+}
